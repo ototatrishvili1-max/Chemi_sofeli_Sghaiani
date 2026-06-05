@@ -1,0 +1,1 @@
+var json_Koshki_20 = {"type":"FeatureCollection","name":"Koshki_20","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"fid":"1","id":null},"geometry":{"type":"Point","coordinates":[44.547603533743406,41.913491344594298]}}]}

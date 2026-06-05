@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="initial-scale=1,user-scalable=no,maximum-scale=1,width=device-width">
+        <meta name="mobile-web-app-capable" content="yes">
+        <meta name="apple-mobile-web-app-capable" content="yes">
+        <link rel="stylesheet" href="./resources/ol.css">
+        <link rel="stylesheet" href="resources/fontawesome-all.min.css">
+        <link href="resources/photon-geocoder-autocomplete.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="./resources/ol-layerswitcher.css">
+        <link rel="stylesheet" href="./resources/qgis2web.css">
+        <style>
+        html, body {
+            background-color: #ffffff;
+        }
+        .ol-control > * {
+            background-color: #f8f8f8!important;
+            color: #444444!important;
+            border-radius: 0px;
+        }
+        .ol-attribution a, .gcd-gl-input::placeholder, .search-layer-input-search::placeholder {
+            color: #444444!important;
+        }
+        .search-layer-input-search {
+            background-color: #f8f8f8!important;
+        }
+        .ol-control > *:focus, .ol-control >*:hover {
+            background-color: rgba(248, 248, 248, 0.7)!important;
+        } 
+        .ol-control {
+            background-color: rgba(255,255,255,.4) !important;
+            padding: 2px !important;
+        } 
+        </style>
+
+        <style>
+        html, body, #map {
+            width: 100%;
+            height: 100%;
+            padding: 0;
+            margin: 0;
+        }
+        </style>
+        <title>ჩემი სოფელი აღაიანი</title>
+    </head>
+    <body>
+        <div id="map">
+            <div id="popup" class="ol-popup">
+                <a href="#" id="popup-closer" class="ol-popup-closer"></a>
+                <div id="popup-content"></div>
+            </div>
+        </div>
+        <script src="resources/qgis2web_expressions.js"></script>
+        <script src="./resources/functions.js"></script>
+        <script src="./resources/ol.js"></script>
+        <script src="./resources/ol-layerswitcher.js"></script>
+        <script src="resources/photon-geocoder-autocomplete.min.js"></script>
+        <script src="resources/olms.js"></script>
+        <script src="layers/gis_osm_places_free_1_villages_1.js"></script><script src="layers/gis_osm_water_a_free_1_2.js"></script><script src="layers/gis_osm_places_free_1_3.js"></script><script src="layers/osm_water_a_free_kaspi_4.js"></script><script src="layers/Kaspi_Municipality_5.js"></script><script src="layers/osm_water_a_free_kaspi_UTM_6.js"></script><script src="layers/Jvari_7.js"></script><script src="layers/Sasaflao_8.js"></script><script src="layers/Skola_9.js"></script><script src="layers/skilawert_10.js"></script><script src="layers/nakvetebi_11.js"></script><script src="layers/Mtavari_Gza_12.js"></script><script src="layers/shemovlitigza_13.js"></script><script src="layers/gzaeklesiisken_14.js"></script><script src="layers/Tower_15.js"></script><script src="layers/School_16.js"></script><script src="layers/Eklesia_17.js"></script><script src="layers/saxlebi_deni_18.js"></script><script src="layers/saxlebi_19.js"></script><script src="layers/Koshki_20.js"></script><script src="layers/photo_21.js"></script>
+        <script src="styles/gis_osm_places_free_1_villages_1_style.js"></script><script src="styles/gis_osm_water_a_free_1_2_style.js"></script><script src="styles/gis_osm_places_free_1_3_style.js"></script><script src="styles/osm_water_a_free_kaspi_4_style.js"></script><script src="styles/Kaspi_Municipality_5_style.js"></script><script src="styles/osm_water_a_free_kaspi_UTM_6_style.js"></script><script src="styles/Jvari_7_style.js"></script><script src="styles/Sasaflao_8_style.js"></script><script src="styles/Skola_9_style.js"></script><script src="styles/skilawert_10_style.js"></script><script src="styles/nakvetebi_11_style.js"></script><script src="styles/Mtavari_Gza_12_style.js"></script><script src="styles/shemovlitigza_13_style.js"></script><script src="styles/gzaeklesiisken_14_style.js"></script><script src="styles/Tower_15_style.js"></script><script src="styles/School_16_style.js"></script><script src="styles/Eklesia_17_style.js"></script><script src="styles/saxlebi_deni_18_style.js"></script><script src="styles/saxlebi_19_style.js"></script><script src="styles/Koshki_20_style.js"></script><script src="styles/photo_21_style.js"></script>
+        <script src="./layers/layers.js" type="text/javascript"></script> 
+        <script src="./resources/Autolinker.min.js"></script>
+        <script src="./resources/qgis2web.js"></script>        
+    </body>
+</html>

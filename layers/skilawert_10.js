@@ -1,0 +1,1 @@
+var json_skilawert_10 = {"type":"FeatureCollection","name":"skilawert_10","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":null},"geometry":{"type":"Point","coordinates":[44.54881477504447,41.90363012267003]}}]}
